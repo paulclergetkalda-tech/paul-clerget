@@ -1,0 +1,16 @@
+{
+  "name": "Réseau Alumni - Fusion Jeunesse",
+  "description": "Plateforme premium pour les anciens de l'incubateur Fusion Jeunesse avec système de membre Plus, annuaire, actualités et chat communautaire.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "bonus": {
+    "instructions": "1. Connectez-vous avec alumni / 2028. 2. Complétez l'onboarding. 3. Explorez les pages. 4. Pour passer en 'Plus' gratuitement, cliquez sur 'Passer en Plus' et utilisez le code promo PAUL.",
+    "evolution": {
+      "auth": "Migrer vers Supabase Auth ou Firebase Auth pour une vraie gestion des comptes.",
+      "db": "Utiliser PostgreSQL (via Supabase) pour stocker les profils et les messages de chat en temps réel.",
+      "payment": "Intégrer Stripe Checkout pour gérer les abonnements de 5,99€.",
+      "ai": "Utiliser l'API Gemini pour offrir des résumés d'actualités personnalisés basés sur le profil de l'alumni."
+    }
+  }
+}
